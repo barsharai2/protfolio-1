@@ -7,22 +7,28 @@
  */
 
 export const site = {
-  name: "Tamanna Shrestha",
+  name: "Barsha Rai",
   initials: "TS",
   role: "Model · Fashion Creator",
   location: "Kathmandu, Nepal",
   availability: "Available worldwide",
-  email: "hello@tamannashrestha.com",
+  email: "hello@barsharai.com",
   phone: "+977 98 0000 0000",
 
   hero: {
     eyebrow: "Portfolio 2026",
-    line1: "Tamanna",
-    line2: "Shrestha",
+    line1: "Barsha",
+    line2: "Rai",
     tagline:
       "Editorial presence, tailored to the frame. Campaign, runway and brand work built on quiet confidence.",
-    ctaPrimary: { label: "View the lookbook", href: "#lookbook" },
-    ctaSecondary: { label: "Work with me", href: "#contact" },
+    ctaPrimary: {
+      label: "View the lookbook",
+      href: "#lookbook",
+    },
+    ctaSecondary: {
+      label: "Work with me",
+      href: "#contact",
+    },
   },
 
   marquee: [
@@ -38,28 +44,64 @@ export const site = {
     eyebrow: "About",
     heading: "Presence is the whole craft.",
     body: [
-      "I'm Tamanna — a Kathmandu-based model and fashion creator working across editorial, campaign and runway. My work sits where tailoring meets stillness: clean silhouettes, considered movement, and a frame that never feels forced.",
+      "I'm Barsha — a Kathmandu-based model and fashion creator working across editorial, campaign and runway. My work sits where tailoring meets stillness: clean silhouettes, considered movement, and a frame that never feels forced.",
       "Over the past five years I've collaborated with designers, studios and brands who care about the details — from a single silk shirt shot in one light, to full seasonal campaigns. I direct my own content too, which means I arrive understanding the shot list, not just the pose.",
     ],
     signatureNote: "Represented independently · Direct booking",
   },
 
   stats: [
-    { value: "5+", label: "Years in front of the lens" },
-    { value: "40+", label: "Campaigns & editorials" },
-    { value: "18", label: "Brand partnerships" },
-    { value: "12", label: "Runway seasons" },
+    {
+      value: "5+",
+      label: "Years in front of the lens",
+    },
+    {
+      value: "40+",
+      label: "Campaigns & editorials",
+    },
+    {
+      value: "18",
+      label: "Brand partnerships",
+    },
+    {
+      value: "12",
+      label: "Runway seasons",
+    },
   ],
 
   measurements: [
-    { k: "Height", v: "5'8\" / 173 cm" },
-    { k: "Bust", v: "32\" / 81 cm" },
-    { k: "Waist", v: "24\" / 61 cm" },
-    { k: "Hips", v: "35\" / 89 cm" },
-    { k: "Dress", v: "UK 8 / EU 36" },
-    { k: "Shoe", v: "EU 39" },
-    { k: "Hair", v: "Dark brown" },
-    { k: "Eyes", v: "Brown" },
+    {
+      k: "Height",
+      v: "5'8\" / 173 cm",
+    },
+    {
+      k: "Bust",
+      v: "32\" / 81 cm",
+    },
+    {
+      k: "Waist",
+      v: "24\" / 61 cm",
+    },
+    {
+      k: "Hips",
+      v: "35\" / 89 cm",
+    },
+    {
+      k: "Dress",
+      v: "UK 8 / EU 36",
+    },
+    {
+      k: "Shoe",
+      v: "EU 39",
+    },
+    {
+      k: "Hair",
+      v: "Dark brown",
+    },
+    {
+      k: "Eyes",
+      v: "Brown",
+    },
   ],
 
   lookbook: {
@@ -67,6 +109,7 @@ export const site = {
     heading: "The Lookbook",
     intro:
       "A rotating selection of recent frames. Full portfolio and digitals available on request.",
+
     items: [
       {
         src: "/media/look-01.jpg",
@@ -99,7 +142,8 @@ export const site = {
         span: "tall",
       },
       {
-        src: "/media/look-06.jpg",
+        // FIXED: actual file is look-06.png
+        src: "/media/look-06.png",
         title: "Low Light",
         meta: "Editorial · 2025",
         span: "short",
@@ -110,6 +154,7 @@ export const site = {
   services: {
     eyebrow: "Services",
     heading: "How we can work together",
+
     items: [
       {
         no: "01",
@@ -137,6 +182,7 @@ export const site = {
   experience: {
     eyebrow: "Experience",
     heading: "Selected credits",
+
     items: [
       {
         year: "2026",
@@ -174,10 +220,11 @@ export const site = {
   testimonials: {
     eyebrow: "Kind Words",
     heading: "From the people behind the camera",
+
     items: [
       {
         quote:
-          "Tamanna understands light before you have to explain it. She gave us the whole campaign in half a day, and every frame was usable.",
+          "Barsha understands light before you have to explain it. She gave us the whole campaign in half a day, and every frame was usable.",
         person: "Aarati Rai",
         title: "Creative Director, House of Meraki",
       },
@@ -203,18 +250,45 @@ export const site = {
   },
 
   socials: [
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "TikTok", href: "https://tiktok.com" },
-    { label: "Email", href: "mailto:hello@tamannashrestha.com" },
+    {
+      label: "Instagram",
+      href: "https://instagram.com",
+    },
+    {
+      label: "LinkedIn",
+      href: "https://linkedin.com",
+    },
+    {
+      label: "TikTok",
+      href: "https://tiktok.com",
+    },
+    {
+      label: "Email",
+      href: "mailto:hello@barsharai.com",
+    },
   ],
 
   nav: [
-    { label: "About", href: "#about" },
-    { label: "Lookbook", href: "#lookbook" },
-    { label: "Services", href: "#services" },
-    { label: "Experience", href: "#experience" },
-    { label: "Contact", href: "#contact" },
+    {
+      label: "About",
+      href: "#about",
+    },
+    {
+      label: "Lookbook",
+      href: "#lookbook",
+    },
+    {
+      label: "Services",
+      href: "#services",
+    },
+    {
+      label: "Experience",
+      href: "#experience",
+    },
+    {
+      label: "Contact",
+      href: "#contact",
+    },
   ],
 };
 

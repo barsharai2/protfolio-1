@@ -13,7 +13,7 @@ export default function About() {
           <div className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
               <Image
-                src="/media/about.jpg"
+                src="/media/about.png"
                 alt={`${site.name} portrait`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"

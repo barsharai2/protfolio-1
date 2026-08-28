@@ -67,8 +67,7 @@ export default function VideoLoop({
   fit = "cover",
   className = "",
   rate = 1,
-  poster = `/media/poster.jpg?v=${V}`,
-  priority = false,
+poster = `/media/poster.png?v=${V}`,  priority = false,
 }: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [ready, setReady] = useState(false);

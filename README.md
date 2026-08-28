@@ -1,4 +1,4 @@
-# Tamanna Shrestha — Portfolio
+# Barsha Rai — Portfolio
 
 A Next.js portfolio site built around the hero film, with a charcoal + soft-blush
 brand palette sampled from the video itself.
@@ -155,7 +155,7 @@ needed. Before going live, update in `src/content/site.ts` and
 
 - the real email and phone
 - the social URLs (currently pointing at instagram.com / linkedin.com)
-- `metadataBase` and the OpenGraph `url` (currently `tamannashrestha.com`)
+- `metadataBase` and the OpenGraph `url` (currently `barsharai.com`)
 
 ## Structure
 

@@ -13,15 +13,15 @@ import "@fontsource-variable/jost";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tamannashrestha.com"),
+  metadataBase: new URL("https://barsharai.com"),
   title: {
     default: `${site.name} — ${site.role}`,
     template: `%s · ${site.name}`,
   },
   description:
-    "Editorial, campaign and runway portfolio of Tamanna Shrestha — model and fashion creator based in Kathmandu, available worldwide.",
+    "Editorial, campaign and runway portfolio of Barsha Rai — model and fashion creator based in Kathmandu, available worldwide.",
   keywords: [
-    "Tamanna Shrestha",
+    "Barsha Rai",
     "model portfolio",
     "fashion model Nepal",
     "editorial",
@@ -33,16 +33,16 @@ export const metadata: Metadata = {
     title: `${site.name} — ${site.role}`,
     description:
       "Editorial, campaign and runway portfolio. Based in Kathmandu, available worldwide.",
-    url: "https://tamannashrestha.com",
+    url: "https://barsharai.com",
     siteName: site.name,
-    images: [{ url: "/media/poster.jpg", width: 1920, height: 1080 }],
+images: [{ url: "/media/poster.png", width: 1920, height: 1080 }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — ${site.role}`,
     description: "Model & fashion creator. Editorial, campaign, runway.",
-    images: ["/media/poster.jpg"],
+    images: ["/media/poster.png"],
   },
 };
 
